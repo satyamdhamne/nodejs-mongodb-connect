@@ -1,0 +1,43 @@
+# Node modules
+node_modules/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Runtime data
+.env
+.env.local
+.env.*.local
+
+# Build / output folders
+dist/
+build/
+coverage/
+.nyc_output/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# IDE / editor folders
+.vscode/
+.idea/
+
+# Optional: local debug / pid files
+pids/
+*.pid
+
+# Optional: OS generated files
+*.swp
+*.swo
+
+# Ignore local test/mock data if it contains sensitive info
+# Uncomment the next line to ignore Mock-Data.json
+# Mock-Data.json
+package-lock.json
+yarn.lock
